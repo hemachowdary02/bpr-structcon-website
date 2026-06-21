@@ -1,6 +1,6 @@
 export default function Contact() {
   return (
-    <section
+    <section id="contact"
       style={{
         padding: "80px 20px",
         textAlign: "center",

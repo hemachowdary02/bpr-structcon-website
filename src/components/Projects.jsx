@@ -7,7 +7,7 @@ export default function Projects() {
   ];
 
   return (
-    <section
+    <section id="projects"
       style={{
         padding: "80px 20px",
         background: "#f5f8fc",

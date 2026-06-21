@@ -9,7 +9,7 @@ export default function Services() {
   ];
 
   return (
-    <section
+    <section id="services"
       style={{
         padding: "80px 20px",
         background: "#ffffff",

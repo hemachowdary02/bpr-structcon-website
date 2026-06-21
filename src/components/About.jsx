@@ -1,6 +1,6 @@
 export default function About() {
   return (
-    <section
+    <section id="about"
       style={{
         padding: "80px 20px",
         background: "#ffffff",

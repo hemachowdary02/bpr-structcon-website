@@ -2,7 +2,7 @@ import logo from "../assets/logo.jpeg";
 
 export default function Hero() {
   return (
-    <section
+    <section id="home"
       style={{
         minHeight: "70vh",
         display: "flex",

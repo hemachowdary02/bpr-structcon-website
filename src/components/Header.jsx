@@ -1,4 +1,11 @@
 export default function Header() {
+  const linkStyle = {
+    color: "white",
+    textDecoration: "none",
+    fontWeight: "bold",
+    cursor: "pointer",
+  };
+
   return (
     <header
       style={{
@@ -8,6 +15,9 @@ export default function Header() {
         padding: "20px 50px",
         background: "#1E4E8C",
         color: "white",
+        position: "sticky",
+        top: "0",
+        zIndex: "1000",
       }}
     >
       <h2>BPR Structcon</h2>
@@ -18,11 +28,25 @@ export default function Header() {
           gap: "25px",
         }}
       >
-        <p>Home</p>
-        <p>About</p>
-        <p>Services</p>
-        <p>Projects</p>
-        <p>Contact</p>
+        <a href="#home" style={linkStyle}>
+          Home
+        </a>
+
+        <a href="#about" style={linkStyle}>
+          About
+        </a>
+
+        <a href="#services" style={linkStyle}>
+          Services
+        </a>
+
+        <a href="#projects" style={linkStyle}>
+          Projects
+        </a>
+
+        <a href="#contact" style={linkStyle}>
+          Contact
+        </a>
       </div>
     </header>
   );
